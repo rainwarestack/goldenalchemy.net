@@ -298,6 +298,22 @@
       "thumbnail": "https://d21klxpge3tttg.cloudfront.net/wp-content/uploads/2026/11/Made-In-Cast-Iron-Skillet-Outdoor1000.jpg"
     },
     {
+      "id": "748c456290482d8bee6c",
+      "title": "Back to Basics: Ham It Up! Sweet & Spicy Griddled Ham Steak",
+      "url": "https://barbecuebible.com/2026/12/01/griddled-ham-steak/",
+      "publisher": "Barbecue Bible",
+      "elements": [
+        "fire"
+      ],
+      "tags": [],
+      "kind": "Article",
+      "origin": "RSS",
+      "publishedAt": "2026-12-01T11:00:52+00:00",
+      "addedAt": "2026-12-01T21:18:50.983242+00:00",
+      "summary": "",
+      "thumbnail": "https://d21klxpge3tttg.cloudfront.net/wp-content/uploads/2023/02/BannerBBQB-WF.jpg"
+    },
+    {
       "id": "4acb28ea9bc03e53dc83",
       "title": "The 12 best recipes to bake in September: Time for apples!",
       "url": "https://www.kingarthurbaking.com/blog/2025/09/02/best-september-recipes",
@@ -807,17 +823,17 @@
       "id": "bbq",
       "name": "Barbecue Bible",
       "url": "https://barbecuebible.com/feed/",
-      "checkedAt": "2026-12-01T02:21:58.691742+00:00",
+      "checkedAt": "2026-12-01T21:18:50.983242+00:00",
       "status": "ok",
-      "refreshedAt": "2026-12-01T02:21:58.691742+00:00"
+      "refreshedAt": "2026-12-01T21:18:50.983242+00:00"
     },
     {
       "id": "baking",
       "name": "King Arthur Baking",
       "url": "https://www.kingarthurbaking.com/blog/feed",
-      "checkedAt": "2026-12-01T02:21:58.691742+00:00",
+      "checkedAt": "2026-12-01T21:18:50.983242+00:00",
       "status": "ok",
-      "refreshedAt": "2026-12-01T02:21:58.691742+00:00"
+      "refreshedAt": "2026-12-01T21:18:50.983242+00:00"
     }
   ]
 }
