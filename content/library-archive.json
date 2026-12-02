@@ -314,6 +314,24 @@
       "thumbnail": "https://d21klxpge3tttg.cloudfront.net/wp-content/uploads/2023/02/BannerBBQB-WF.jpg"
     },
     {
+      "id": "a8f58c3870444b712cb4",
+      "title": "Smoked Turkey Legs: Big Flavor, Small Effort.",
+      "url": "https://barbecuebible.com/2026/12/02/big-flavor-small-effort-smoked-turkey-legs/",
+      "publisher": "Barbecue Bible",
+      "elements": [
+        "fire"
+      ],
+      "tags": [
+        "hot smoking"
+      ],
+      "kind": "Article",
+      "origin": "RSS",
+      "publishedAt": "2026-12-02T11:00:01+00:00",
+      "addedAt": "2026-12-02T17:30:36.006258+00:00",
+      "summary": "",
+      "thumbnail": "https://d21klxpge3tttg.cloudfront.net/wp-content/uploads/2024/11/turkey-ham-SG_01.jpg"
+    },
+    {
       "id": "4acb28ea9bc03e53dc83",
       "title": "The 12 best recipes to bake in September: Time for apples!",
       "url": "https://www.kingarthurbaking.com/blog/2025/09/02/best-september-recipes",
@@ -816,6 +834,22 @@
       "addedAt": "2026-12-01T02:21:58.691742+00:00",
       "summary": "",
       "thumbnail": "https://www.kingarthurbaking.com/sites/default/files/styles/featured_image/public/2026-11/Extract%20vs%20Emulsion%20vs%20Paste_Blog_2026_Shot%201_0021.jpg?itok=2t_wC_r7"
+    },
+    {
+      "id": "e3e6ef6b52ce263c9c47",
+      "title": "13 best recipes to bake in December : Get ready for your most delicious December yet.",
+      "url": "https://www.kingarthurbaking.com/blog/2026/12/01/best-december-recipes",
+      "publisher": "King Arthur Baking",
+      "elements": [
+        "air"
+      ],
+      "tags": [],
+      "kind": "Article",
+      "origin": "RSS",
+      "publishedAt": null,
+      "addedAt": "2026-12-02T17:30:36.006258+00:00",
+      "summary": "",
+      "thumbnail": "https://www.kingarthurbaking.com/sites/default/files/styles/featured_image/public/2026-08/Snowman-Meringues_Holiday-Cookie-Campaign_2026_LIFESTYLE_H_1513_0.jpg?itok=_ziJ4B2q"
     }
   ],
   "sources": [
@@ -823,17 +857,17 @@
       "id": "bbq",
       "name": "Barbecue Bible",
       "url": "https://barbecuebible.com/feed/",
-      "checkedAt": "2026-12-01T21:18:50.983242+00:00",
+      "checkedAt": "2026-12-02T17:30:36.006258+00:00",
       "status": "ok",
-      "refreshedAt": "2026-12-01T21:18:50.983242+00:00"
+      "refreshedAt": "2026-12-02T17:30:36.006258+00:00"
     },
     {
       "id": "baking",
       "name": "King Arthur Baking",
       "url": "https://www.kingarthurbaking.com/blog/feed",
-      "checkedAt": "2026-12-01T21:18:50.983242+00:00",
+      "checkedAt": "2026-12-02T17:30:36.006258+00:00",
       "status": "ok",
-      "refreshedAt": "2026-12-01T21:18:50.983242+00:00"
+      "refreshedAt": "2026-12-02T17:30:36.006258+00:00"
     }
   ]
 }
