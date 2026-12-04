@@ -850,6 +850,22 @@
       "addedAt": "2026-12-02T17:30:36.006258+00:00",
       "summary": "",
       "thumbnail": "https://www.kingarthurbaking.com/sites/default/files/styles/featured_image/public/2026-08/Snowman-Meringues_Holiday-Cookie-Campaign_2026_LIFESTYLE_H_1513_0.jpg?itok=_ziJ4B2q"
+    },
+    {
+      "id": "b9f9cf7ef5582944eed9",
+      "title": "Why you should reverse cream your sugar cookies: For flatter cookies that hold their shape, turn to this mixing method.",
+      "url": "https://www.kingarthurbaking.com/blog/2026/12/03/reverse-cream-cookies",
+      "publisher": "King Arthur Baking",
+      "elements": [
+        "air"
+      ],
+      "tags": [],
+      "kind": "Article",
+      "origin": "RSS",
+      "publishedAt": null,
+      "addedAt": "2026-12-04T10:17:30.113034+00:00",
+      "summary": "",
+      "thumbnail": "https://www.kingarthurbaking.com/sites/default/files/styles/featured_image/public/2023-11/Soft-Frosted-Sugar-Cookies_0696.jpg?itok=BqoOkhx1"
     }
   ],
   "sources": [
@@ -857,17 +873,17 @@
       "id": "bbq",
       "name": "Barbecue Bible",
       "url": "https://barbecuebible.com/feed/",
-      "checkedAt": "2026-12-03T19:33:55.726611+00:00",
+      "checkedAt": "2026-12-04T10:17:30.113034+00:00",
       "status": "ok",
-      "refreshedAt": "2026-12-03T19:33:55.726611+00:00"
+      "refreshedAt": "2026-12-04T10:17:30.113034+00:00"
     },
     {
       "id": "baking",
       "name": "King Arthur Baking",
       "url": "https://www.kingarthurbaking.com/blog/feed",
-      "checkedAt": "2026-12-03T19:33:55.726611+00:00",
+      "checkedAt": "2026-12-04T10:17:30.113034+00:00",
       "status": "ok",
-      "refreshedAt": "2026-12-03T19:33:55.726611+00:00"
+      "refreshedAt": "2026-12-04T10:17:30.113034+00:00"
     }
   ]
 }
