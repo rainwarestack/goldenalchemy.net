@@ -332,6 +332,25 @@
       "thumbnail": "https://d21klxpge3tttg.cloudfront.net/wp-content/uploads/2024/11/turkey-ham-SG_01.jpg"
     },
     {
+      "id": "14359e2864a59ccfe26b",
+      "title": "The Art of Grilling a Whole Beef Tenderloin",
+      "url": "https://barbecuebible.com/2026/12/04/how-to-grill-a-whole-beef-tenderloin/",
+      "publisher": "Barbecue Bible",
+      "elements": [
+        "fire"
+      ],
+      "tags": [
+        "grilling",
+        "hot smoking"
+      ],
+      "kind": "Article",
+      "origin": "RSS",
+      "publishedAt": "2026-12-04T11:00:10+00:00",
+      "addedAt": "2026-12-04T19:44:38.455831+00:00",
+      "summary": "",
+      "thumbnail": "https://d21klxpge3tttg.cloudfront.net/wp-content/uploads/2019/07/featured-untrimmed-beef-tenderloin-1024x640.jpg"
+    },
+    {
       "id": "4acb28ea9bc03e53dc83",
       "title": "The 12 best recipes to bake in September: Time for apples!",
       "url": "https://www.kingarthurbaking.com/blog/2025/09/02/best-september-recipes",
@@ -873,17 +892,17 @@
       "id": "bbq",
       "name": "Barbecue Bible",
       "url": "https://barbecuebible.com/feed/",
-      "checkedAt": "2026-12-04T10:17:30.113034+00:00",
+      "checkedAt": "2026-12-04T19:44:38.455831+00:00",
       "status": "ok",
-      "refreshedAt": "2026-12-04T10:17:30.113034+00:00"
+      "refreshedAt": "2026-12-04T19:44:38.455831+00:00"
     },
     {
       "id": "baking",
       "name": "King Arthur Baking",
       "url": "https://www.kingarthurbaking.com/blog/feed",
-      "checkedAt": "2026-12-04T10:17:30.113034+00:00",
+      "checkedAt": "2026-12-04T19:44:38.455831+00:00",
       "status": "ok",
-      "refreshedAt": "2026-12-04T10:17:30.113034+00:00"
+      "refreshedAt": "2026-12-04T19:44:38.455831+00:00"
     }
   ]
 }
