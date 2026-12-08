@@ -351,6 +351,22 @@
       "thumbnail": "https://d21klxpge3tttg.cloudfront.net/wp-content/uploads/2019/07/featured-untrimmed-beef-tenderloin-1024x640.jpg"
     },
     {
+      "id": "a8a0f78d2bcc7a808e4d",
+      "title": "2026 Last-Minute BBQ Holiday Gift Guide",
+      "url": "https://barbecuebible.com/2026/12/08/2026-last-minute-bbq-holiday-gift-guide/",
+      "publisher": "Barbecue Bible",
+      "elements": [
+        "fire"
+      ],
+      "tags": [],
+      "kind": "Article",
+      "origin": "RSS",
+      "publishedAt": "2026-12-08T11:00:35+00:00",
+      "addedAt": "2026-12-08T15:35:01.331872+00:00",
+      "summary": "",
+      "thumbnail": "https://d21klxpge3tttg.cloudfront.net/wp-content/uploads/2026/11/East-Oak_Smokers_1000.jpg"
+    },
+    {
       "id": "4acb28ea9bc03e53dc83",
       "title": "The 12 best recipes to bake in September: Time for apples!",
       "url": "https://www.kingarthurbaking.com/blog/2025/09/02/best-september-recipes",
@@ -908,17 +924,17 @@
       "id": "bbq",
       "name": "Barbecue Bible",
       "url": "https://barbecuebible.com/feed/",
-      "checkedAt": "2026-12-08T03:34:50.177870+00:00",
+      "checkedAt": "2026-12-08T15:35:01.331872+00:00",
       "status": "ok",
-      "refreshedAt": "2026-12-08T03:34:50.177870+00:00"
+      "refreshedAt": "2026-12-08T15:35:01.331872+00:00"
     },
     {
       "id": "baking",
       "name": "King Arthur Baking",
       "url": "https://www.kingarthurbaking.com/blog/feed",
-      "checkedAt": "2026-12-08T03:34:50.177870+00:00",
+      "checkedAt": "2026-12-08T15:35:01.331872+00:00",
       "status": "ok",
-      "refreshedAt": "2026-12-08T03:34:50.177870+00:00"
+      "refreshedAt": "2026-12-08T15:35:01.331872+00:00"
     }
   ]
 }
