@@ -885,6 +885,22 @@
       "addedAt": "2026-12-04T10:17:30.113034+00:00",
       "summary": "",
       "thumbnail": "https://www.kingarthurbaking.com/sites/default/files/styles/featured_image/public/2023-11/Soft-Frosted-Sugar-Cookies_0696.jpg?itok=BqoOkhx1"
+    },
+    {
+      "id": "548f6044c525beb14b26",
+      "title": "21 holiday make-ahead breakfast recipes (so you can sleep in!) : When it comes to stress-free holiday breakfast, a little planning goes a long way.",
+      "url": "https://www.kingarthurbaking.com/blog/2026/12/07/holiday-make-ahead-breakfast",
+      "publisher": "King Arthur Baking",
+      "elements": [
+        "air"
+      ],
+      "tags": [],
+      "kind": "Article",
+      "origin": "RSS",
+      "publishedAt": null,
+      "addedAt": "2026-12-08T03:34:50.177870+00:00",
+      "summary": "",
+      "thumbnail": "https://www.kingarthurbaking.com/sites/default/files/styles/featured_image/public/2025-10/Orange-Rolls_BOTW_2025_Lifestyle_H_0458.jpg?itok=-MFBPzA3"
     }
   ],
   "sources": [
@@ -892,17 +908,17 @@
       "id": "bbq",
       "name": "Barbecue Bible",
       "url": "https://barbecuebible.com/feed/",
-      "checkedAt": "2026-12-07T13:39:36.004466+00:00",
+      "checkedAt": "2026-12-08T03:34:50.177870+00:00",
       "status": "ok",
-      "refreshedAt": "2026-12-07T13:39:36.004466+00:00"
+      "refreshedAt": "2026-12-08T03:34:50.177870+00:00"
     },
     {
       "id": "baking",
       "name": "King Arthur Baking",
       "url": "https://www.kingarthurbaking.com/blog/feed",
-      "checkedAt": "2026-12-07T13:39:36.004466+00:00",
+      "checkedAt": "2026-12-08T03:34:50.177870+00:00",
       "status": "ok",
-      "refreshedAt": "2026-12-07T13:39:36.004466+00:00"
+      "refreshedAt": "2026-12-08T03:34:50.177870+00:00"
     }
   ]
 }
