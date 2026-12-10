@@ -917,6 +917,22 @@
       "addedAt": "2026-12-08T03:34:50.177870+00:00",
       "summary": "",
       "thumbnail": "https://www.kingarthurbaking.com/sites/default/files/styles/featured_image/public/2025-10/Orange-Rolls_BOTW_2025_Lifestyle_H_0458.jpg?itok=-MFBPzA3"
+    },
+    {
+      "id": "fcefafcc4f8b4da4e1f3",
+      "title": "The best gift for serious bread bakers: a pro-level proofer : Take your bread to the next level.",
+      "url": "https://www.kingarthurbaking.com/blog/2026/12/09/best-bread-proofer",
+      "publisher": "King Arthur Baking",
+      "elements": [
+        "air"
+      ],
+      "tags": [],
+      "kind": "Article",
+      "origin": "RSS",
+      "publishedAt": null,
+      "addedAt": "2026-12-10T05:45:00.632007+00:00",
+      "summary": "",
+      "thumbnail": "https://www.kingarthurbaking.com/sites/default/files/styles/featured_image/public/2026-12/400917%20Proofer%20Pro_Direct_2026_Shot%201_H_0386.jpg?itok=1-f45foH"
     }
   ],
   "sources": [
@@ -924,17 +940,17 @@
       "id": "bbq",
       "name": "Barbecue Bible",
       "url": "https://barbecuebible.com/feed/",
-      "checkedAt": "2026-12-09T14:58:00.993622+00:00",
+      "checkedAt": "2026-12-10T05:45:00.632007+00:00",
       "status": "ok",
-      "refreshedAt": "2026-12-09T14:58:00.993622+00:00"
+      "refreshedAt": "2026-12-10T05:45:00.632007+00:00"
     },
     {
       "id": "baking",
       "name": "King Arthur Baking",
       "url": "https://www.kingarthurbaking.com/blog/feed",
-      "checkedAt": "2026-12-09T14:58:00.993622+00:00",
+      "checkedAt": "2026-12-10T05:45:00.632007+00:00",
       "status": "ok",
-      "refreshedAt": "2026-12-09T14:58:00.993622+00:00"
+      "refreshedAt": "2026-12-10T05:45:00.632007+00:00"
     }
   ]
 }
