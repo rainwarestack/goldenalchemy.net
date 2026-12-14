@@ -958,17 +958,17 @@
       "id": "bbq",
       "name": "Barbecue Bible",
       "url": "https://barbecuebible.com/feed/",
-      "checkedAt": "2026-12-14T01:57:46.951843+00:00",
+      "checkedAt": "2026-12-14T17:33:24.913220+00:00",
       "status": "ok",
-      "refreshedAt": "2026-12-14T01:57:46.951843+00:00"
+      "refreshedAt": "2026-12-14T17:33:24.913220+00:00"
     },
     {
       "id": "baking",
       "name": "King Arthur Baking",
       "url": "https://www.kingarthurbaking.com/blog/feed",
-      "checkedAt": "2026-12-14T01:57:46.951843+00:00",
+      "checkedAt": "2026-12-14T17:33:24.913220+00:00",
       "status": "ok",
-      "refreshedAt": "2026-12-14T01:57:46.951843+00:00"
+      "refreshedAt": "2026-12-14T17:33:24.913220+00:00"
     }
   ]
 }
