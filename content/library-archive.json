@@ -385,6 +385,25 @@
       "thumbnail": "https://d21klxpge3tttg.cloudfront.net/wp-content/uploads/2016/08/picanha-2-728x444.jpg"
     },
     {
+      "id": "65e830434f89f0cbcf55",
+      "title": "Back to Basics: Caramelized Pears with a French Twist",
+      "url": "https://barbecuebible.com/2026/12/15/caramelized-pears-with-chocolate-sauce/",
+      "publisher": "Barbecue Bible",
+      "elements": [
+        "fire"
+      ],
+      "tags": [
+        "griddling",
+        "grilling"
+      ],
+      "kind": "Article",
+      "origin": "RSS",
+      "publishedAt": "2026-12-15T11:00:32+00:00",
+      "addedAt": "2026-12-15T14:01:45.790583+00:00",
+      "summary": "",
+      "thumbnail": "https://d21klxpge3tttg.cloudfront.net/wp-content/uploads/2023/02/BannerBBQB-WF.jpg"
+    },
+    {
       "id": "4acb28ea9bc03e53dc83",
       "title": "The 12 best recipes to bake in September: Time for apples!",
       "url": "https://www.kingarthurbaking.com/blog/2025/09/02/best-september-recipes",
@@ -951,6 +970,22 @@
       "addedAt": "2026-12-10T05:45:00.632007+00:00",
       "summary": "",
       "thumbnail": "https://www.kingarthurbaking.com/sites/default/files/styles/featured_image/public/2026-12/400917%20Proofer%20Pro_Direct_2026_Shot%201_H_0386.jpg?itok=1-f45foH"
+    },
+    {
+      "id": "9f6b73cbfa2c7ed8cd51",
+      "title": "Best flour for cookies: How to choose: All-purpose flour vs. bread flour vs. cake flour ... and more.",
+      "url": "https://www.kingarthurbaking.com/blog/2026/12/14/best-flour-for-cookies",
+      "publisher": "King Arthur Baking",
+      "elements": [
+        "air"
+      ],
+      "tags": [],
+      "kind": "Article",
+      "origin": "RSS",
+      "publishedAt": null,
+      "addedAt": "2026-12-15T14:01:45.790583+00:00",
+      "summary": "",
+      "thumbnail": "https://www.kingarthurbaking.com/sites/default/files/styles/featured_image/public/2023-06/Roll-Out-Sugar-Cookies_0486.jpg?itok=DQ_rBZSV"
     }
   ],
   "sources": [
@@ -958,17 +993,17 @@
       "id": "bbq",
       "name": "Barbecue Bible",
       "url": "https://barbecuebible.com/feed/",
-      "checkedAt": "2026-12-14T17:33:24.913220+00:00",
+      "checkedAt": "2026-12-15T14:01:45.790583+00:00",
       "status": "ok",
-      "refreshedAt": "2026-12-14T17:33:24.913220+00:00"
+      "refreshedAt": "2026-12-15T14:01:45.790583+00:00"
     },
     {
       "id": "baking",
       "name": "King Arthur Baking",
       "url": "https://www.kingarthurbaking.com/blog/feed",
-      "checkedAt": "2026-12-14T17:33:24.913220+00:00",
+      "checkedAt": "2026-12-15T14:01:45.790583+00:00",
       "status": "ok",
-      "refreshedAt": "2026-12-14T17:33:24.913220+00:00"
+      "refreshedAt": "2026-12-15T14:01:45.790583+00:00"
     }
   ]
 }
