@@ -986,6 +986,22 @@
       "addedAt": "2026-12-15T14:01:45.790583+00:00",
       "summary": "",
       "thumbnail": "https://www.kingarthurbaking.com/sites/default/files/styles/featured_image/public/2023-06/Roll-Out-Sugar-Cookies_0486.jpg?itok=DQ_rBZSV"
+    },
+    {
+      "id": "80e03ab35ebb6cbafe51",
+      "title": "Should you bake your cookies in English muffin rings? : For a thick, chewy center and crispy edges, try this unexpected cookie technique.",
+      "url": "https://www.kingarthurbaking.com/blog/2026/12/16/cookies-english-muffin-rings",
+      "publisher": "King Arthur Baking",
+      "elements": [
+        "air"
+      ],
+      "tags": [],
+      "kind": "Article",
+      "origin": "RSS",
+      "publishedAt": null,
+      "addedAt": "2026-12-17T06:03:07.455680+00:00",
+      "summary": "",
+      "thumbnail": "https://www.kingarthurbaking.com/sites/default/files/styles/featured_image/public/2026-12/Bake%20Cookies%20in%20English%20Muffin%20Rings_Blog_2027_Photo%201_HV_0025.jpg?itok=TT4YQNnD"
     }
   ],
   "sources": [
@@ -993,17 +1009,17 @@
       "id": "bbq",
       "name": "Barbecue Bible",
       "url": "https://barbecuebible.com/feed/",
-      "checkedAt": "2026-12-17T00:13:19.938597+00:00",
+      "checkedAt": "2026-12-17T06:03:07.455680+00:00",
       "status": "ok",
-      "refreshedAt": "2026-12-17T00:13:19.938597+00:00"
+      "refreshedAt": "2026-12-17T06:03:07.455680+00:00"
     },
     {
       "id": "baking",
       "name": "King Arthur Baking",
       "url": "https://www.kingarthurbaking.com/blog/feed",
-      "checkedAt": "2026-12-17T00:13:19.938597+00:00",
+      "checkedAt": "2026-12-17T06:03:07.455680+00:00",
       "status": "ok",
-      "refreshedAt": "2026-12-17T00:13:19.938597+00:00"
+      "refreshedAt": "2026-12-17T06:03:07.455680+00:00"
     }
   ]
 }
