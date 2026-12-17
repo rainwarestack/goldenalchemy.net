@@ -993,17 +993,17 @@
       "id": "bbq",
       "name": "Barbecue Bible",
       "url": "https://barbecuebible.com/feed/",
-      "checkedAt": "2026-12-16T18:01:56.085776+00:00",
+      "checkedAt": "2026-12-17T00:13:19.938597+00:00",
       "status": "ok",
-      "refreshedAt": "2026-12-16T18:01:56.085776+00:00"
+      "refreshedAt": "2026-12-17T00:13:19.938597+00:00"
     },
     {
       "id": "baking",
       "name": "King Arthur Baking",
       "url": "https://www.kingarthurbaking.com/blog/feed",
-      "checkedAt": "2026-12-16T18:01:56.085776+00:00",
+      "checkedAt": "2026-12-17T00:13:19.938597+00:00",
       "status": "ok",
-      "refreshedAt": "2026-12-16T18:01:56.085776+00:00"
+      "refreshedAt": "2026-12-17T00:13:19.938597+00:00"
     }
   ]
 }
