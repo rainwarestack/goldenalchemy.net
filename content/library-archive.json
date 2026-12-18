@@ -1028,17 +1028,17 @@
       "id": "bbq",
       "name": "Barbecue Bible",
       "url": "https://barbecuebible.com/feed/",
-      "checkedAt": "2026-12-18T16:18:47.767404+00:00",
+      "checkedAt": "2026-12-18T21:11:26.912464+00:00",
       "status": "ok",
-      "refreshedAt": "2026-12-18T16:18:47.767404+00:00"
+      "refreshedAt": "2026-12-18T21:11:26.912464+00:00"
     },
     {
       "id": "baking",
       "name": "King Arthur Baking",
       "url": "https://www.kingarthurbaking.com/blog/feed",
-      "checkedAt": "2026-12-18T16:18:47.767404+00:00",
+      "checkedAt": "2026-12-18T21:11:26.912464+00:00",
       "status": "ok",
-      "refreshedAt": "2026-12-18T16:18:47.767404+00:00"
+      "refreshedAt": "2026-12-18T21:11:26.912464+00:00"
     }
   ]
 }
