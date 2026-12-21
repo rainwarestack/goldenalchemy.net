@@ -423,6 +423,22 @@
       "thumbnail": "https://d21klxpge3tttg.cloudfront.net/wp-content/uploads/2026/12/Asmoke-turkey-breast_04.jpg"
     },
     {
+      "id": "6e587b8bcd0924ca4775",
+      "title": "Announcing Barbecue University® 2027 with Steven Raichlen",
+      "url": "https://barbecuebible.com/2026/12/21/barbecue-university-2027/",
+      "publisher": "Barbecue Bible",
+      "elements": [
+        "fire"
+      ],
+      "tags": [],
+      "kind": "Article",
+      "origin": "RSS",
+      "publishedAt": "2026-12-21T11:00:24+00:00",
+      "addedAt": "2026-12-21T19:06:06.199203+00:00",
+      "summary": "",
+      "thumbnail": "https://d21klxpge3tttg.cloudfront.net/wp-content/uploads/2024/11/Tables-Barbecue-University.jpg"
+    },
+    {
       "id": "4acb28ea9bc03e53dc83",
       "title": "The 12 best recipes to bake in September: Time for apples!",
       "url": "https://www.kingarthurbaking.com/blog/2025/09/02/best-september-recipes",
@@ -1028,17 +1044,17 @@
       "id": "bbq",
       "name": "Barbecue Bible",
       "url": "https://barbecuebible.com/feed/",
-      "checkedAt": "2026-12-21T09:07:26.556319+00:00",
+      "checkedAt": "2026-12-21T19:06:06.199203+00:00",
       "status": "ok",
-      "refreshedAt": "2026-12-21T09:07:26.556319+00:00"
+      "refreshedAt": "2026-12-21T19:06:06.199203+00:00"
     },
     {
       "id": "baking",
       "name": "King Arthur Baking",
       "url": "https://www.kingarthurbaking.com/blog/feed",
-      "checkedAt": "2026-12-21T09:07:26.556319+00:00",
+      "checkedAt": "2026-12-21T19:06:06.199203+00:00",
       "status": "ok",
-      "refreshedAt": "2026-12-21T09:07:26.556319+00:00"
+      "refreshedAt": "2026-12-21T19:06:06.199203+00:00"
     }
   ]
 }
