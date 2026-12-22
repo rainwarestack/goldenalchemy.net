@@ -798,7 +798,7 @@
       "publishedAt": null,
       "addedAt": "2026-11-04T21:29:19.156990+00:00",
       "summary": "",
-      "thumbnail": "https://www.kingarthurbaking.com/sites/default/files/styles/featured_image/public/2026-09/how%20to%20proof%20bread%20in%20oven.jpg?itok=PebUg4wv"
+      "thumbnail": "https://www.kingarthurbaking.com/sites/default/files/styles/featured_image/public/2026-12/Pizza-Dough-Class_1854.jpg?itok=75sWicO_"
     },
     {
       "id": "bc82bee897cc0ef392c8",
@@ -1055,6 +1055,22 @@
       "addedAt": "2026-12-17T06:03:07.455680+00:00",
       "summary": "",
       "thumbnail": "https://www.kingarthurbaking.com/sites/default/files/styles/featured_image/public/2026-12/Bake%20Cookies%20in%20English%20Muffin%20Rings_Blog_2027_Photo%201_HV_0025.jpg?itok=TT4YQNnD"
+    },
+    {
+      "id": "134a183081418bfea890",
+      "title": "Our 10 most popular recipes of 2026 : Which recipe came out on top?",
+      "url": "https://www.kingarthurbaking.com/blog/2026/12/22/best-recipes-2026",
+      "publisher": "King Arthur Baking",
+      "elements": [
+        "air"
+      ],
+      "tags": [],
+      "kind": "Article",
+      "origin": "RSS",
+      "publishedAt": null,
+      "addedAt": "2026-12-22T22:04:16.279889+00:00",
+      "summary": "",
+      "thumbnail": "https://www.kingarthurbaking.com/sites/default/files/styles/featured_image/public/2026-03/Cream-Cheese-Chocolate-Chip-Cookies_BOTW_2026_Graphic_H_0657.jpg?itok=NtwZ64bR"
     }
   ],
   "sources": [
@@ -1062,17 +1078,17 @@
       "id": "bbq",
       "name": "Barbecue Bible",
       "url": "https://barbecuebible.com/feed/",
-      "checkedAt": "2026-12-22T16:53:21.593467+00:00",
+      "checkedAt": "2026-12-22T22:04:16.279889+00:00",
       "status": "ok",
-      "refreshedAt": "2026-12-22T16:53:21.593467+00:00"
+      "refreshedAt": "2026-12-22T22:04:16.279889+00:00"
     },
     {
       "id": "baking",
       "name": "King Arthur Baking",
       "url": "https://www.kingarthurbaking.com/blog/feed",
-      "checkedAt": "2026-12-22T16:53:21.593467+00:00",
+      "checkedAt": "2026-12-22T22:04:16.279889+00:00",
       "status": "ok",
-      "refreshedAt": "2026-12-22T16:53:21.593467+00:00"
+      "refreshedAt": "2026-12-22T22:04:16.279889+00:00"
     }
   ]
 }
