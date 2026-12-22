@@ -439,6 +439,24 @@
       "thumbnail": "https://d21klxpge3tttg.cloudfront.net/wp-content/uploads/2024/11/Tables-Barbecue-University.jpg"
     },
     {
+      "id": "73a0abfb841fe475cfc3",
+      "title": "Prime Rib Takes a Turn on the Rotisserie",
+      "url": "https://barbecuebible.com/2026/12/22/rosemary-rotisserie-prime-rib/",
+      "publisher": "Barbecue Bible",
+      "elements": [
+        "fire"
+      ],
+      "tags": [
+        "grilling"
+      ],
+      "kind": "Article",
+      "origin": "RSS",
+      "publishedAt": "2026-12-22T11:00:17+00:00",
+      "addedAt": "2026-12-22T16:53:21.593467+00:00",
+      "summary": "",
+      "thumbnail": "https://d21klxpge3tttg.cloudfront.net/wp-content/uploads/2026/12/rib-roast-rosemary-prep.jpg"
+    },
+    {
       "id": "4acb28ea9bc03e53dc83",
       "title": "The 12 best recipes to bake in September: Time for apples!",
       "url": "https://www.kingarthurbaking.com/blog/2025/09/02/best-september-recipes",
@@ -780,7 +798,7 @@
       "publishedAt": null,
       "addedAt": "2026-11-04T21:29:19.156990+00:00",
       "summary": "",
-      "thumbnail": "https://www.kingarthurbaking.com/sites/default/files/styles/featured_image/public/2026-12/Pizza-Dough-Class_1854.jpg?itok=75sWicO_"
+      "thumbnail": "https://www.kingarthurbaking.com/sites/default/files/styles/featured_image/public/2026-09/how%20to%20proof%20bread%20in%20oven.jpg?itok=PebUg4wv"
     },
     {
       "id": "bc82bee897cc0ef392c8",
@@ -1044,17 +1062,17 @@
       "id": "bbq",
       "name": "Barbecue Bible",
       "url": "https://barbecuebible.com/feed/",
-      "checkedAt": "2026-12-22T09:01:33.681623+00:00",
+      "checkedAt": "2026-12-22T16:53:21.593467+00:00",
       "status": "ok",
-      "refreshedAt": "2026-12-22T09:01:33.681623+00:00"
+      "refreshedAt": "2026-12-22T16:53:21.593467+00:00"
     },
     {
       "id": "baking",
       "name": "King Arthur Baking",
       "url": "https://www.kingarthurbaking.com/blog/feed",
-      "checkedAt": "2026-12-22T09:01:33.681623+00:00",
+      "checkedAt": "2026-12-22T16:53:21.593467+00:00",
       "status": "ok",
-      "refreshedAt": "2026-12-22T09:01:33.681623+00:00"
+      "refreshedAt": "2026-12-22T16:53:21.593467+00:00"
     }
   ]
 }
