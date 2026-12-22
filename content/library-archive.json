@@ -780,7 +780,7 @@
       "publishedAt": null,
       "addedAt": "2026-11-04T21:29:19.156990+00:00",
       "summary": "",
-      "thumbnail": "https://www.kingarthurbaking.com/sites/default/files/styles/featured_image/public/2026-09/how%20to%20proof%20bread%20in%20oven.jpg?itok=PebUg4wv"
+      "thumbnail": "https://www.kingarthurbaking.com/sites/default/files/styles/featured_image/public/2026-12/Pizza-Dough-Class_1854.jpg?itok=75sWicO_"
     },
     {
       "id": "bc82bee897cc0ef392c8",
@@ -1044,17 +1044,17 @@
       "id": "bbq",
       "name": "Barbecue Bible",
       "url": "https://barbecuebible.com/feed/",
-      "checkedAt": "2026-12-21T19:06:06.199203+00:00",
+      "checkedAt": "2026-12-22T01:31:39.745487+00:00",
       "status": "ok",
-      "refreshedAt": "2026-12-21T19:06:06.199203+00:00"
+      "refreshedAt": "2026-12-22T01:31:39.745487+00:00"
     },
     {
       "id": "baking",
       "name": "King Arthur Baking",
       "url": "https://www.kingarthurbaking.com/blog/feed",
-      "checkedAt": "2026-12-21T19:06:06.199203+00:00",
+      "checkedAt": "2026-12-22T01:31:39.745487+00:00",
       "status": "ok",
-      "refreshedAt": "2026-12-21T19:06:06.199203+00:00"
+      "refreshedAt": "2026-12-22T01:31:39.745487+00:00"
     }
   ]
 }
