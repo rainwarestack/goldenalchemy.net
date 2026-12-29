@@ -457,6 +457,24 @@
       "thumbnail": "https://d21klxpge3tttg.cloudfront.net/wp-content/uploads/2026/12/rib-roast-rosemary-prep.jpg"
     },
     {
+      "id": "501af1355e7a573a15e1",
+      "title": "Oysters Hit the Grill",
+      "url": "https://barbecuebible.com/2026/12/29/how-to-grill-oysters/",
+      "publisher": "Barbecue Bible",
+      "elements": [
+        "fire"
+      ],
+      "tags": [
+        "grilling"
+      ],
+      "kind": "Article",
+      "origin": "RSS",
+      "publishedAt": "2026-12-29T11:00:58+00:00",
+      "addedAt": "2026-12-29T12:41:26.513849+00:00",
+      "summary": "",
+      "thumbnail": "https://d21klxpge3tttg.cloudfront.net/wp-content/uploads/2019/08/smoke-roasted-florida-oysters-clams-01-1024x640.jpg"
+    },
+    {
       "id": "4acb28ea9bc03e53dc83",
       "title": "The 12 best recipes to bake in September: Time for apples!",
       "url": "https://www.kingarthurbaking.com/blog/2025/09/02/best-september-recipes",
@@ -1078,17 +1096,17 @@
       "id": "bbq",
       "name": "Barbecue Bible",
       "url": "https://barbecuebible.com/feed/",
-      "checkedAt": "2026-12-29T03:44:13.683930+00:00",
+      "checkedAt": "2026-12-29T12:41:26.513849+00:00",
       "status": "ok",
-      "refreshedAt": "2026-12-29T03:44:13.683930+00:00"
+      "refreshedAt": "2026-12-29T12:41:26.513849+00:00"
     },
     {
       "id": "baking",
       "name": "King Arthur Baking",
       "url": "https://www.kingarthurbaking.com/blog/feed",
-      "checkedAt": "2026-12-29T03:44:13.683930+00:00",
+      "checkedAt": "2026-12-29T12:41:26.513849+00:00",
       "status": "ok",
-      "refreshedAt": "2026-12-29T03:44:13.683930+00:00"
+      "refreshedAt": "2026-12-29T12:41:26.513849+00:00"
     }
   ]
 }
