@@ -1114,17 +1114,17 @@
       "id": "bbq",
       "name": "Barbecue Bible",
       "url": "https://barbecuebible.com/feed/",
-      "checkedAt": "2027-01-01T11:15:15.653513+00:00",
+      "checkedAt": "2027-01-01T18:54:51.105559+00:00",
       "status": "ok",
-      "refreshedAt": "2027-01-01T11:15:15.653513+00:00"
+      "refreshedAt": "2027-01-01T18:54:51.105559+00:00"
     },
     {
       "id": "baking",
       "name": "King Arthur Baking",
       "url": "https://www.kingarthurbaking.com/blog/feed",
-      "checkedAt": "2027-01-01T11:15:15.653513+00:00",
+      "checkedAt": "2027-01-01T18:54:51.105559+00:00",
       "status": "ok",
-      "refreshedAt": "2027-01-01T11:15:15.653513+00:00"
+      "refreshedAt": "2027-01-01T18:54:51.105559+00:00"
     }
   ]
 }
