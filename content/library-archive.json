@@ -475,6 +475,24 @@
       "thumbnail": "https://d21klxpge3tttg.cloudfront.net/wp-content/uploads/2019/08/smoke-roasted-florida-oysters-clams-01-1024x640.jpg"
     },
     {
+      "id": "cb2edf447ebde7bf6854",
+      "title": "What’s Hot and What’s Not: Steven Raichlen’s Barbecue Trends for 2027",
+      "url": "https://barbecuebible.com/2027/01/01/bbq-trends-2027/",
+      "publisher": "Barbecue Bible",
+      "elements": [
+        "fire"
+      ],
+      "tags": [
+        "grilling"
+      ],
+      "kind": "Article",
+      "origin": "RSS",
+      "publishedAt": "2027-01-01T11:00:21+00:00",
+      "addedAt": "2027-01-01T11:15:15.653513+00:00",
+      "summary": "",
+      "thumbnail": "https://d21klxpge3tttg.cloudfront.net/wp-content/uploads/2020/03/Beer-Can-Chicken-IS.jpg"
+    },
+    {
       "id": "4acb28ea9bc03e53dc83",
       "title": "The 12 best recipes to bake in September: Time for apples!",
       "url": "https://www.kingarthurbaking.com/blog/2025/09/02/best-september-recipes",
@@ -1096,17 +1114,17 @@
       "id": "bbq",
       "name": "Barbecue Bible",
       "url": "https://barbecuebible.com/feed/",
-      "checkedAt": "2027-01-01T02:47:23.567825+00:00",
+      "checkedAt": "2027-01-01T11:15:15.653513+00:00",
       "status": "ok",
-      "refreshedAt": "2027-01-01T02:47:23.567825+00:00"
+      "refreshedAt": "2027-01-01T11:15:15.653513+00:00"
     },
     {
       "id": "baking",
       "name": "King Arthur Baking",
       "url": "https://www.kingarthurbaking.com/blog/feed",
-      "checkedAt": "2027-01-01T02:47:23.567825+00:00",
+      "checkedAt": "2027-01-01T11:15:15.653513+00:00",
       "status": "ok",
-      "refreshedAt": "2027-01-01T02:47:23.567825+00:00"
+      "refreshedAt": "2027-01-01T11:15:15.653513+00:00"
     }
   ]
 }
